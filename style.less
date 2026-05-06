@@ -1,0 +1,212 @@
+// out: "css/styles.css"
+@primary: #333;
+@secondary: white;
+@icon-spacing: 15px;
+
+d-block w-100 {
+    width: 50%;
+}
+
+.btn#second {
+    text-align: center;
+}
+
+footer {
+    margin-top:5%;
+    text-align: center;
+}
+
+.more {
+    padding-top: 5%;
+    img {
+        width: 40%;
+        float: left;
+        margin-right: 20px;  
+    }
+
+    h2 {
+        margin-top: 10%;
+        text-align: center;
+        margin-left: 58%;
+        margin-right: 2%;
+        font-size: 120%;
+    }
+
+    p {
+        margin-top: 0;
+        text-align: center;
+        margin-left: 58%;
+        margin-right: 2%;
+        font-size: 110%;
+    }
+
+    .long-btn.second {
+        text-align: center;
+        margin-left: 31%;
+        margin-right: 2%;
+    }
+}
+
+.testimonials {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 10%;
+}
+
+.testi1, .testi2 {
+    width: 45%;
+    padding: 2%;
+    background-color: darken(@primary, 5%);
+    border-radius: 10px;
+}
+
+.testi1 {
+    text-align: left;
+}
+
+.testi2 {
+    text-align: right;
+}
+
+html {
+    background-color: @primary;
+}
+
+body {
+    background-color: @primary;
+    margin-left: 10%;
+    margin-right: 10%;
+    color: white;
+}
+
+article {
+    padding-top: 5%;
+    padding-bottom: 3%;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+.navbar {
+    background-color: @primary;
+
+    .navbar-brand {
+        color: @secondary;
+        font-size: 25px;
+        font-weight: 400;
+        margin-left: 0%;
+        font-family: "Bebas Neue", sans-serif;
+        font-style: normal;
+    }
+
+    .navbar-nav {
+        display: flex;
+        justify-content: center;
+        flex: 1;
+        margin-left: 17%; 
+
+        .nav-link {
+            color: @secondary;
+            margin: 0 10px;
+        }
+
+        .bi {
+            color: @secondary;
+
+            &:hover {
+                color: #ccc;
+            }
+        }
+
+        .nav-link:hover {
+            color: #dedede;
+        }
+    }
+
+    .btn-secondary {
+        color: @secondary;
+        border-color: @secondary;
+
+        &:hover {
+            color: #dedede;
+            border-color: #dedede;
+        }
+    }
+
+    .long-btn {
+        width: 200px;
+        padding: 10px 20px;
+    }
+
+    .container-fluid {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .ms-auto {
+        display: flex;
+        align-items: center;
+
+        .btn {
+            margin-left: auto;
+        }
+
+        .navbar-nav {
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+        }
+
+        .navbar-nav .bi {
+            margin-left: @icon-spacing;
+            display: inline-block;
+        }
+    }
+
+    @media (max-width: 991px) {
+        .navbar-nav {
+            justify-content: space-between;
+        }
+
+        .btn {
+            margin-left: 0;
+            margin-top: 10px;
+        }
+    }
+}
+
+.clearfix {
+    padding-top: 5%;
+    text-align: center;
+
+    h2 {
+        font-size: 25px;
+        padding-top: 10%;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    img {
+        width: 40%;
+    }
+}
+
+.long-btn.second {
+    display: block;
+    margin: 20px auto;
+}
+
+.clearfix.contact {
+    img {
+        width: 40%;
+    }
+}
+
+footer.contact {
+    padding-top: 2%;
+}
